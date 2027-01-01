@@ -2,7 +2,7 @@ version: "3.9"
 
 services:
   devopsdb:
-    image: bayannachinna/mydevops:dbimage
+    image: bayannachinna/javaproject:db-image
     ports:
       - "3306:3306"
     deploy:
@@ -11,7 +11,7 @@ services:
       - mynetwork
 
   application:
-    image: bayannachinna/mydevops:appimage
+    image: bayannachinna/javaproject:app-image
     ports:
       - "1111:8080"
     deploy:
